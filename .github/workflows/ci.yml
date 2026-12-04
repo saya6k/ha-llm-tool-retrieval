@@ -2,7 +2,7 @@ name: CI
 
 # Entry point that runs the check suite (HACS + hassfest) on every push/PR.
 # Release automation lives in the standalone release-drafter.yml — it needs its
-# own pull_request_target trigger for autolabeling, which a workflow_call-only
+# own pull_request trigger for autolabeling, which a workflow_call-only
 # file can't receive. Docs deploy is not here either: it runs from docs.yml on
 # the release-published event.
 # yamllint disable-line rule:truthy
